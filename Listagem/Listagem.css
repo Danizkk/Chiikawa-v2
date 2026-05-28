@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #fff6f8;
+  background: #f59bad;
   color: #5c4b51;
 }
 
@@ -116,6 +116,24 @@ nav a:hover {
   animation: subir 1s ease;
 }
 
+.card2 {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.4s;
+  animation: subir 1s ease;
+}
+
+.card3 {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.4s;
+  animation: subir 1s ease;
+}
+
 .card:hover {
   transform: translateY(-10px);
 }
@@ -126,7 +144,27 @@ nav a:hover {
   object-fit: cover;
 }
 
+.card2 img {
+  width: 34%;
+  height: 274px;
+  object-fit: cover;
+}
+
+.card3 img {
+  width: 31%;
+  height: 274px;
+  object-fit: cover;
+}
+
 .card-content {
+  padding: 20px;
+}
+
+.card-content2 {
+  padding: 20px;
+}
+
+.card-content3 {
   padding: 20px;
 }
 
@@ -249,4 +287,17 @@ footer {
   .banner p {
     font-size: 16px;
   }
+
+  .card2 img {
+    width: 46%;
+    height: 274px;
+    object-fit: cover;
+  }
+
+  .card3 img {
+    width: 41%;
+    height: 274px;
+    object-fit: cover;
+  }
+
 }

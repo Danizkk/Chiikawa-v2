@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #fff6f8;
+  background: #f59bad;
   color: #5c4b51;
 }
 
@@ -195,6 +195,10 @@ footer {
 
 .links a:hover {
   color: #f9a8c1;
+}
+
+.img {
+  width: 100%;
 }
 
 @keyframes fade {

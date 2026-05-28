@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #fff6f8;
+  background: #f59bad;
   color: #5c4b51;
 }
 
@@ -73,6 +73,16 @@ nav a:hover {
   display: inline-block;
   margin-top: 20px;
   background: #f9a8c1;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.botao2 {
+  width: 61%;
+  margin-top: 20px;
   color: white;
   padding: 12px 25px;
   border-radius: 10px;

@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #fff6f8;
+  background: #f59bad;
   color: #5c4b51;
 }
 
@@ -111,7 +111,7 @@ nav a:hover {
 }
 
 .card img {
-  width: 22%;
+  width: 32%;
   height: 274px;
   object-fit: cover;
 }
@@ -240,5 +240,11 @@ footer {
 
   .banner p {
     font-size: 16px;
+  }
+
+  .card img {
+    width: 65%;
+    height: 274px;
+    object-fit: cover;
   }
 }
